@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  newsify-helm:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-05-09T15:50:06.109924817Z"
+    description: A Helm chart for Kubernetes
+    digest: e3bc6a10b66064e380542cd31ecec8f249291561d9efa6571daeeb7d4978e1ea
+    name: newsify-helm
+    type: application
+    urls:
+    - newsify-helm-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-05-09T15:50:06.109485742Z"
